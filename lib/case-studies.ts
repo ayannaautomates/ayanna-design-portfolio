@@ -1948,6 +1948,7 @@ export const aspellServicesCaseStudy: CaseStudy = {
         "All 29 old addresses tested live and landing on the right page",
         "No trackers and no third-party scripts",
         "Six security headers confirmed on the live domain",
+        "Zero automated WCAG 2.2 AA violations across all 9 pages, desktop and mobile",
         "Email unaffected by the switch",
       ],
     },
