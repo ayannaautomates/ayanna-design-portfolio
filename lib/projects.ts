@@ -126,6 +126,26 @@ export const projects: Project[] = [
     isConcept: true,
   },
   {
+    slug: "aspell-services",
+    title: "Aspell Services",
+    year: 2026,
+    category: "Web Design",
+    description:
+      "A new website for a service-disabled veteran-owned project management firm, moved off WordPress and swapped live with all 29 old addresses still landing.",
+    longDescription:
+      "Aspell Services is a service-disabled veteran-owned firm in San Antonio that places project managers and IT professionals with government agencies and companies. Its old WordPress site listed services and certifications without showing a buyer why to choose the firm. The new site leads with the people, puts every service on one grid, gives the federal, state and local certifications their own section, and keeps four client reviews word for word. The owner picked the direction and sent three rounds of edits through a feedback portal. It is built in Next.js on a Cloudflare Worker in the client's own account, loads no third-party scripts, and sends six security headers on every response. Every old address redirects to its closest new page, and the cutover left the firm's email untouched.",
+    image: "/projects/aspell-services.png",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "Cloudflare Workers",
+      "Content Security Policy",
+      "Redirects",
+    ],
+    liveUrl: "https://www.aspell.com/",
+    githubUrl: "",
+  },
+  {
     slug: "we-haul-it-all",
     title: "We Haul It All",
     year: 2026,

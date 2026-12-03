@@ -1863,6 +1863,106 @@ export const empowerNorthEndCaseStudy: CaseStudy = {
   ],
 };
 
+export const aspellServicesCaseStudy: CaseStudy = {
+  slug: "aspell-services",
+  title: "Aspell Services",
+  subtitle:
+    "How a service-disabled veteran-owned project management firm moved off WordPress to a faster, locked-down site built for the people who hire it, and went live with every old link still landing.",
+  meta: [
+    { label: "Client", value: "Aspell Services, Inc." },
+    { label: "Sector", value: "Project Management / Government Contracting" },
+    { label: "Location", value: "San Antonio, TX" },
+    { label: "Platform", value: "Next.js on Cloudflare Workers" },
+    { label: "Timeline", value: "October to December 2026" },
+    { label: "Status", value: "Live in Production" },
+  ],
+  stats: [
+    {
+      value: "29",
+      label: "old addresses redirected, every one still lands",
+    },
+    {
+      value: "0",
+      label: "third-party scripts or trackers",
+    },
+    {
+      value: "6",
+      label: "security headers on every response",
+    },
+  ],
+  phases: [
+    {
+      id: "business",
+      step: "01",
+      title: "The Business",
+      paragraphs: [
+        "Aspell Services is a service-disabled veteran-owned firm, founded in 2012 and based in San Antonio, with offices in New York and Massachusetts. It places certified project managers and IT professionals with government agencies and companies, and runs cybersecurity, quality systems and team-building work.",
+        "Much of its work comes through government contracting, so the people reading the site are often deciding who to hire or who to team with.",
+      ],
+    },
+    {
+      id: "problem",
+      step: "02",
+      title: "The Problem",
+      paragraphs: [
+        "The old WordPress site said what the firm did, but made a buyer work to see why it was the right pick.",
+      ],
+      bullets: [
+        "On the homepage, services were a list of names with little behind them",
+        "Certifications were a row of small logos with no explanation",
+        "A Google tracking tag loaded on every visit",
+        "Placeholder blog posts and empty pages were still in the sitemap",
+      ],
+    },
+    {
+      id: "approach",
+      step: "03",
+      title: "The Approach",
+      paragraphs: [
+        "Patrick picked one homepage direction over a photo-led version, and the full site grew from that choice. He sent three rounds of edits straight from the pages through a feedback portal, one ticket per change.",
+      ],
+      bullets: [
+        "A homepage that leads with the people and the mission, not a slogan",
+        "Every service on one grid, each linking to its own section",
+        "Federal, state and local certifications in their own section, with the full list spelled out",
+        "Four client reviews quoted word for word from the old site",
+        "A capability statement PDF one click from every page",
+        "The old site's accessibility statement and sitemap carried over",
+      ],
+    },
+    {
+      id: "system",
+      step: "04",
+      title: "The System",
+      paragraphs: [
+        "The site is built in Next.js and runs on a Cloudflare Worker in the client's own Cloudflare account, deploying automatically from GitHub. It loads only its own files, enforced by a strict content security policy, with five more security headers on every response.",
+        "Every address in the old WordPress sitemap redirects to its closest page on the new site, down to the individual service. The cutover changed only the website records, so the firm's Microsoft 365 email kept running the whole time.",
+      ],
+    },
+    {
+      id: "results",
+      step: "05",
+      title: "Results",
+      bullets: [
+        "Live on December 2, 2026, six weeks after the first build",
+        "All 29 old addresses tested live and landing on the right page",
+        "No trackers and no third-party scripts",
+        "Six security headers confirmed on the live domain",
+        "Email unaffected by the switch",
+      ],
+    },
+    {
+      id: "why-it-matters",
+      step: "06",
+      title: "Why This Matters",
+      paragraphs: [
+        "A firm that sells project management and cybersecurity is judged by how its own house is kept. The site has to read clearly to a contracting officer and hold up to a basic security check.",
+        "Everything lives in the client's own accounts, from the domain and hosting to the code, so the site keeps working whoever is at the keyboard.",
+      ],
+    },
+  ],
+};
+
 export const weHaulItAllCaseStudy: CaseStudy = {
   slug: "we-haul-it-all",
   title: "We Haul It All",
@@ -1963,6 +2063,7 @@ export const weHaulItAllCaseStudy: CaseStudy = {
 };
 
 const caseStudies: Record<string, CaseStudy> = {
+  [aspellServicesCaseStudy.slug]: aspellServicesCaseStudy,
   [weHaulItAllCaseStudy.slug]: weHaulItAllCaseStudy,
   [empowerNorthEndCaseStudy.slug]: empowerNorthEndCaseStudy,
   [aiForGirlsEnterpriseCaseStudy.slug]: aiForGirlsEnterpriseCaseStudy,
